@@ -1,0 +1,49 @@
+# Python virtual environments and local tooling
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Local application data — each teammate gets their own database
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db-journal
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+gemini-check/
+
+# Frontend dependencies and generated builds
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# Java binaries, except the deliberately bundled MIT PlantUML renderer
+*.jar
+!/tools/plantuml.jar
+*.class
+
+# Local IDE/OS files and logs
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
