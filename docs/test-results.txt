@@ -1,0 +1,4 @@
+...........                                                              [100%]
+11 passed in 0.86s
+
+GitHub-ready package: 11 backend tests passed in a clean local clone (2 dependency deprecation warnings); actual Java/Graphviz sample SVG rendered, frontend JavaScript syntax checked. Windows, React build, Docker and live GitHub upload not tested.
